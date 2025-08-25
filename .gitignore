@@ -9,3 +9,4 @@ bin/
 __pycache__/
 include/
 pyvenv.cfg
+lib64
