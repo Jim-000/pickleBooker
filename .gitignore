@@ -1,0 +1,9 @@
+.venv/
+venv/
+env/
+build/
+dist/
+lib/
+lib64/
+bin/
+__pycache__/

@@ -15,9 +15,9 @@ def login(browser, email, password):
 
 def clickDay(page, day):
     print("trying to select day")
-    is_booked = page.locator(f"div.react-datepicker__day.day-booked.react-datepicker__day--0{day}").evaluate("el => el.classList.contains('day-booked')")
+    is_booked = page.locator(f"div.react-datepicker__day.react-datepicker__day--0{day}").evaluate("el => el.classList.contains('day-booked')")
     if is_booked == False:
-        page.click(f'[aria-label="day-{day}"]', no_wait_after=True, timeout=10)
+        page.click(f'[aria-label="day-{day}"]', no_wait_after=True, timeout=1000)
         return schedule.CancelJob
     
     
