@@ -69,7 +69,7 @@ def makeRes(page, courtList, time, day, month, year, monthName): #future argumen
                 try:
                     page.locator(f"button.smart-button.btn.btn-sm.park-reservation-btn:has-text('Reserve: {int(convertedTime / 100)}:{convertedTime % 100}0 {beginPos}—{int(convertedEndTime / 100)}:00 {endPos}')").first.wait_for(timeout=1000)
                     if (page.locator(f"button.park-reservation-btn:has-text('Reserve: {int(convertedTime / 100)}:{convertedTime % 100}0 {beginPos}—{int(convertedEndTime / 100)}:00 {endPos}')").is_disabled()) == False:
-                        #page.click(f"button.park-reservation-btn:has-text('Reserve: {int(convertedTime / 100)}:{convertedTime % 100}0 {beginPos}—{int(convertedEndTime / 100)}:00 {endPos}')")
+                        page.click(f"button.park-reservation-btn:has-text('Reserve: {int(convertedTime / 100)}:{convertedTime % 100}0 {beginPos}—{int(convertedEndTime / 100)}:00 {endPos}')")
                         if page.locator(f"button.park-reservation-btn:has-text('Cancel: {int(convertedTime / 100)}:{convertedTime % 100}0 {beginPos}—{int(convertedEndTime / 100)}:00 {endPos}')"):
                             print("Court resevered!")
                         reserved = True

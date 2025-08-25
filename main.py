@@ -96,7 +96,7 @@ if type(scheduleDelay) == int:
 
 with sync_playwright() as p:
     monthName = ''
-    browser = p.firefox.launch(headless=False)
+    browser = p.firefox.launch()
     page = reserveCourt.login(browser, r.getEmail(), r.getPassword())
     for month in monthDictList:
                 if month['num'] == r.month:
