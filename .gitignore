@@ -8,4 +8,4 @@ lib64/
 bin/
 __pycache__/
 include/
-pyvenv.cfg/
+pyvenv.cfg
