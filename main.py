@@ -93,7 +93,7 @@ if type(scheduleDelay) == int:
     
         if not schedule.get_jobs():
             break
-
+        
 with sync_playwright() as p:
     monthName = ''
     browser = p.firefox.launch()

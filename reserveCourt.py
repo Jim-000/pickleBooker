@@ -52,6 +52,7 @@ def makeRes(page, courtList, time, day, month, year, monthName): #future argumen
                     schedule.run_pending()
                     if not schedule.get_jobs(): 
                         break
+                    page.reload()
                     t.sleep(1)
                 beginPos = 'AM'
                 endPos = 'AM'
