@@ -17,7 +17,7 @@ def clickDay(page, day):
     print("trying to select day")
     is_booked = page.locator(f'[class$="react-datepicker__day--0{day}"]').evaluate("el => el.classList.contains('day-booked')")
     if is_booked == False:
-        page.click(f'[aria-label="day-{day}"]', no_wait_after=True, timeout=1000)
+        page.locator(f'[class$="react-datepicker__day--0{day}"]').click()
         return schedule.CancelJob
     
     
