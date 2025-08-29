@@ -14,16 +14,16 @@ print(r.formatting)
 def reservationData():
     while r.setDate() == False:
         print("Please verify input and try again")
-        continue
+ 
     while r.setTime() == False:
         print("Please verify input and try again")
-        continue
+        
     while r.setCourt() == False:
         print("Please verify input and try again")
-        continue
+        
     while r.setUserAndPass() == False:
         print("Please verify input and try again")
-        continue
+        
 
 reservationData()
 
@@ -36,10 +36,10 @@ while True:
     elif (answer.lower() == 'n' or answer.lower() == 'no'):
         print("Create a new reservation:")
         reservationData()
-        continue
+        
     else:
         print("Invalid input")
-        continue
+        
 
 def getDateAndTime():
     print("Getting time...")
